@@ -1,0 +1,19 @@
+# Core dependencies for speech-to-text caption platform
+speechrecognition==3.10.0
+pyaudio==0.2.11
+googletrans==4.0.0rc1
+
+# Alternative real-time libraries (choose one based on your needs)
+# RealtimeSTT==0.3.104  # Uncomment for advanced real-time features
+# pyttsx3==2.90  # Uncomment for text-to-speech features
+
+# GUI alternatives (optional)
+# PyQt5==5.15.7  # Uncomment for PyQt5 version
+# PyQt6==6.4.0   # Uncomment for PyQt6 version
+
+# Platform-specific dependencies
+pywin32; sys_platform == "win32"
+
+# Additional utilities (optional)
+# tkinter-tooltip==2.0.0  # For enhanced UI tooltips
+# pillow>=8.0.0  # For image processing if needed
